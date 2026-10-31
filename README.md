@@ -25,15 +25,15 @@ You may download the latest release for your system:
 
 ### Windows
 
-- [steampanno-1.1.0-windows-x64](https://github.com/kirnosenko/SteamPanno/releases/download/1.1.0/steampanno-1.1.0-windows-x64.zip) (x64 binaries)
+- [steampanno-1.2.0-windows-x64](https://github.com/kirnosenko/SteamPanno/releases/download/1.2.0/steampanno-1.2.0-windows-x64.zip) (x64 binaries)
 
 ### Linux
 
-- [steampanno-1.1.0-linux-x64](https://github.com/kirnosenko/SteamPanno/releases/download/1.1.0/steampanno-1.1.0-linux-x64.zip) (x64 binaries)
+- [steampanno-1.2.0-linux-x64](https://github.com/kirnosenko/SteamPanno/releases/download/1.2.0/steampanno-1.2.0-linux-x64.zip) (x64 binaries)
 
 ### macOS
 
-- [steampanno-1.1.0-macos-uni](https://github.com/kirnosenko/SteamPanno/releases/download/1.1.0/steampanno-1.1.0-macos-uni.zip) (Apple Silicon and Apple Intel app package)
+- [steampanno-1.2.0-macos-uni](https://github.com/kirnosenko/SteamPanno/releases/download/1.2.0/steampanno-1.2.0-macos-uni.zip) (Apple Silicon and Apple Intel app package)
 
 ## How To Use It
 
